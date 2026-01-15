@@ -1,0 +1,189 @@
+.multiselect-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  width: 100%;
+  position: relative;
+}
+
+.multiselect-full {
+  width: 100%;
+}
+
+.multiselect-label {
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.multiselect-required {
+  color: var(--error);
+  margin-left: 2px;
+}
+
+.multiselect-container {
+  position: relative;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background-color: var(--background);
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.multiselect-container:focus-within {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-light);
+}
+
+.multiselect-selected {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  min-height: 44px;
+  align-items: center;
+}
+
+.multiselect-placeholder {
+  color: var(--text-secondary);
+  opacity: 0.6;
+}
+
+.multiselect-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  background-color: var(--primary-light);
+  color: var(--primary);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-sm);
+}
+
+.multiselect-tag-remove {
+  background: none;
+  border: none;
+  color: var(--primary);
+  cursor: pointer;
+  font-size: var(--font-size-lg);
+  line-height: 1;
+  padding: 0;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+  transition: var(--transition);
+}
+
+.multiselect-tag-remove:hover {
+  background-color: var(--primary);
+  color: white;
+}
+
+.multiselect-toggle {
+  background: none;
+  border: none;
+  padding: var(--spacing-sm) var(--spacing-md);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: var(--transition);
+  font-size: var(--font-size-sm);
+}
+
+.multiselect-toggle.open {
+  transform: rotate(180deg);
+}
+
+.multiselect-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: var(--spacing-xs);
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  z-index: 1000;
+  max-height: 300px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.multiselect-search {
+  padding: var(--spacing-sm);
+  border-bottom: 1px solid var(--border);
+}
+
+.multiselect-search-input {
+  width: 100%;
+  padding: var(--spacing-sm);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-sm);
+}
+
+.multiselect-options {
+  overflow-y: auto;
+  max-height: 200px;
+}
+
+.multiselect-option {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-md);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.multiselect-option:hover {
+  background-color: var(--background-light);
+}
+
+.multiselect-option input[type="checkbox"] {
+  cursor: pointer;
+}
+
+.multiselect-no-results {
+  padding: var(--spacing-md);
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+}
+
+.multiselect-add-new {
+  padding: var(--spacing-sm);
+  border-top: 1px solid var(--border);
+  background-color: var(--background-light);
+}
+
+.multiselect-add-btn {
+  width: 100%;
+  padding: var(--spacing-sm) var(--spacing-md);
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: var(--font-size-sm);
+  transition: var(--transition);
+}
+
+.multiselect-add-btn:hover {
+  background-color: var(--primary-dark);
+}
+
+.multiselect-error-message {
+  font-size: var(--font-size-sm);
+  color: var(--error);
+  margin-top: var(--spacing-xs);
+}

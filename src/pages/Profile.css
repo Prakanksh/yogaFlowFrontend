@@ -1,0 +1,232 @@
+.profile {
+  min-height: 100vh;
+  background: var(--background-light);
+}
+
+.profile-header {
+  background: var(--background);
+  border-bottom: 1px solid var(--border);
+  padding: var(--spacing-lg) 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: var(--shadow-sm);
+}
+
+.profile-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+}
+
+.profile-nav h1 {
+  font-size: var(--font-size-2xl);
+  color: var(--text-primary);
+  flex: 1;
+  text-align: center;
+}
+
+.profile-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-size: var(--font-size-lg);
+  color: var(--text-secondary);
+}
+
+.profile-main {
+  padding: var(--spacing-xl) 0;
+}
+
+.profile-form {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+.profile-section {
+  background: var(--background);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-xl);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border);
+}
+
+.profile-section h2 {
+  font-size: var(--font-size-xl);
+  margin-bottom: var(--spacing-lg);
+  color: var(--text-primary);
+  padding-bottom: var(--spacing-md);
+  border-bottom: 1px solid var(--border);
+}
+
+.profile-error {
+  padding: var(--spacing-md);
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid var(--error);
+  border-radius: var(--radius-md);
+  color: var(--error);
+  font-size: var(--font-size-sm);
+  text-align: center;
+}
+
+.profile-success {
+  padding: var(--spacing-md);
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid var(--success);
+  border-radius: var(--radius-md);
+  color: var(--success);
+  font-size: var(--font-size-sm);
+  text-align: center;
+}
+
+/* Injury Form */
+.injury-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  padding: var(--spacing-lg);
+  background: var(--background-light);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--spacing-lg);
+}
+
+.injury-level-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.injury-slider {
+  width: 100%;
+  height: 8px;
+  border-radius: var(--radius-full);
+  background: var(--border);
+  outline: none;
+  -webkit-appearance: none;
+}
+
+.injury-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: var(--radius-full);
+  background: var(--primary);
+  cursor: pointer;
+}
+
+.injury-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: var(--radius-full);
+  background: var(--primary);
+  cursor: pointer;
+  border: none;
+}
+
+.injury-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.injury-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  background: var(--background-light);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+}
+
+.injury-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.injury-info strong {
+  color: var(--text-primary);
+  font-size: var(--font-size-base);
+}
+
+.injury-info span {
+  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+}
+
+.injury-info p {
+  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  margin-top: var(--spacing-xs);
+}
+
+/* Time Range */
+.time-range-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.time-range-inputs {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.time-range-inputs input {
+  flex: 1;
+}
+
+.time-range-inputs span {
+  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+}
+
+.profile-actions {
+  margin-top: var(--spacing-lg);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .profile-nav {
+    flex-wrap: wrap;
+  }
+
+  .profile-nav h1 {
+    font-size: var(--font-size-xl);
+    order: 3;
+    width: 100%;
+    margin-top: var(--spacing-sm);
+  }
+
+  .profile-section {
+    padding: var(--spacing-lg);
+  }
+
+  .injury-form {
+    padding: var(--spacing-md);
+  }
+
+  .injury-item {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .time-range-inputs {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .time-range-inputs span {
+    text-align: center;
+  }
+}

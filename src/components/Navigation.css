@@ -1,0 +1,150 @@
+/* Mobile Bottom Navigation */
+.nav-bottom {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--background);
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: var(--spacing-sm) var(--spacing-xs);
+  z-index: 1000;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-xs);
+  text-decoration: none;
+  color: var(--text-secondary);
+  transition: var(--transition);
+  flex: 1;
+  max-width: 100px;
+  border-radius: var(--radius-md);
+}
+
+.nav-item:hover {
+  background: var(--background-light);
+  color: var(--primary);
+}
+
+.nav-item.active {
+  color: var(--primary);
+}
+
+.nav-icon {
+  font-size: var(--font-size-xl);
+  margin-bottom: var(--spacing-xs);
+}
+
+.nav-label {
+  font-size: var(--font-size-xs);
+  font-weight: 500;
+}
+
+/* Desktop Top Navigation */
+.nav-top {
+  display: none;
+  background: var(--background);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: var(--shadow-sm);
+}
+
+.nav-top-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-md) 0;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  text-decoration: none;
+  color: var(--text-primary);
+  font-size: var(--font-size-xl);
+  font-weight: 600;
+}
+
+.nav-logo-icon {
+  font-size: var(--font-size-2xl);
+}
+
+.nav-logo-text {
+  color: var(--primary);
+}
+
+.nav-top-links {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+}
+
+.nav-top-link {
+  text-decoration: none;
+  color: var(--text-secondary);
+  font-size: var(--font-size-base);
+  font-weight: 500;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+}
+
+.nav-top-link:hover {
+  color: var(--primary);
+  background: var(--primary-light);
+}
+
+.nav-top-link.active {
+  color: var(--primary);
+  background: var(--primary-light);
+}
+
+.nav-top-logout {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  padding: var(--spacing-xs) var(--spacing-md);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.nav-top-logout:hover {
+  border-color: var(--error);
+  color: var(--error);
+  background: rgba(239, 68, 68, 0.1);
+}
+
+/* Show desktop nav on larger screens */
+@media (min-width: 769px) {
+  .nav-bottom {
+    display: none;
+  }
+
+  .nav-top {
+    display: block;
+  }
+}
+
+/* Add padding to bottom of pages on mobile to account for bottom nav */
+@media (max-width: 768px) {
+  .dashboard-main,
+  .profile-main,
+  .generate-flow-main,
+  .flow-list-main,
+  .flow-detail-main {
+    padding-bottom: 80px; /* Space for bottom nav */
+  }
+}
